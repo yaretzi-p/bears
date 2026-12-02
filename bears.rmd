@@ -27,7 +27,7 @@ model.1 <- lm(LENGTH~NECK,data=bears)
 summary.lm(model.1)
 ```
 
-### Summary
+### Model LENGTH ~ NECK Summary
 
 The regression model has an adjusted R-squared of 0.7476 and a residual standard error of 5.376. The model shows a positive relationship between neck size and body length, indicating that bears with larger neck measurements tend to have greater body lengths.
 
@@ -38,6 +38,9 @@ model.2 <- lm(LENGTH~HEADLEN,data=bears)
 summary.lm(model.2)
 ```
 
+### Model LENGTH ~ HEADLEN Summary 
+
+The regression model has an adjusted R-squared of 0.8434 and a residual standard error of 4.235. The model demonstrates a positive relationship between head length and body length, indicating that bears with longer heads tend to have greater body lengths.
 
 ## Model LENGTH ~ HeadWTH
 
