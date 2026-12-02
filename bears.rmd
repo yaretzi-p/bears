@@ -66,4 +66,35 @@ The regression model has an adjusted R-squared of 0.7869 and a residual standard
 
 ## Model LENGTH ~ WEIGHT
 
+```{r}
+model.5 <- lm(LENGTH~WEIGHT,data=bears)
+summary.lm(model.5)
+```
 
+### Model LENGTH ~ WEIGHT Summary
+
+The regression model has an adjusted R-squared of 0.7423 and a residual standard error of 5.432. The model demonstrates a positive relationship between weight and body length, indicating that heavier bears tend to have greater body lengths. Weight is a stronger predictor than head width but a weaker predictor than chest size and head length.
+
+## Model Comparison
+
+The following models are ranked from worst to best based on
+their adjusted R-squared and residual standard error.
+
+| Model | Adjusted R-squared | RSE |
+|---|---:|---:|
+| HEADWTH | 0.5321 | 7.320 |
+| WEIGHT | 0.7423 | 5.432 |
+| CHEST | 0.7869 | 4.939 |
+| HEADLEN | 0.8434 | 4.235 |
+
+## Conclusion
+
+After comparing the four regression models, head length is
+the strongest predictor of a bear's body length because it
+has the highest adjusted R-squared of 0.8434 and the lowest
+residual standard error of 4.235. In contrast, head width is
+the weakest predictor because it has the lowest adjusted
+R-squared of 0.5321 and the highest residual standard error
+of 7.32. Although all four models demonstrate positive
+relationships with body length, head length provides the
+best model fit.
