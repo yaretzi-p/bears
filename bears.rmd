@@ -18,17 +18,25 @@ bears$SEX<- as.factor(bears$SEX)
 bears$MONTH<- as.factor(bears$MONTH)
 ```
 
-## Model LENGTH ~ NECK  this is an example  
+## Model LENGTH ~ NECK  this is an example
+
+Compare all models that predict LENGTH other than NECK.  
+Then order them from worst to best by its value of Adjusted-Rsquared (bigger is better), or by RSE (residual standard error) where smaller is better.
 ```{r}
 model.1 <- lm(LENGTH~NECK,data=bears)
 summary.lm(model.1)
 ```
 
-Compare all models that predict LENGTH other than NECK.  
-Then order them from worst to best by its value of Adjusted-Rsquared (bigger is better), or by RSE (residual standard error) where smaller is better. 
+### Summary
+
+The regression model has an adjusted R-squared of 0.7476 and a residual standard error of 5.376. The model shows a positive relationship between neck size and body length, indicating that bears with larger neck measurements tend to have greater body lengths.
 
 ## Model LENGTH ~ HEADLEN
 
+```{r}
+model.2 <- lm(LENGTH~HEADLEN,data=bears)
+summary.lm(model.2)
+```
 
 
 ## Model LENGTH ~ HeadWTH
