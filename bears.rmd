@@ -44,7 +44,14 @@ The regression model has an adjusted R-squared of 0.8434 and a residual standard
 
 ## Model LENGTH ~ HeadWTH
 
+```{r}
+model.3 <- lm(LENGTH~HEADWTH,data=bears)
+summary.lm(model.3)
+```
 
+### Model LENGTH ~ HEADWTH Summary
+
+The regression model has an adjusted R-squared of 0.5321 and a residual standard error of 7.32. Although the model demonstrates a positive relationship between head width and body length, head width is a weaker predictor of body length than head length because it has a lower adjusted R-squared and a higher residual standard error.
 
 ## Model LENGTH ~ CHEST
 
