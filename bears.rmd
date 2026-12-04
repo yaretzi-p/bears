@@ -27,6 +27,15 @@ model.1 <- lm(LENGTH~NECK,data=bears)
 summary.lm(model.1)
 ```
 
+```{r}
+plot(LENGTH ~ NECK, data = bears,
+     main = "Body Length vs. Neck Size",
+     xlab = "Neck Size",
+     ylab = "Body Length",
+     pch = 19, col = "steelblue")
+abline(model.1, col = "red", lwd = 2)
+```
+
 ### Model LENGTH ~ NECK Summary
 
 The regression model has an adjusted R-squared of 0.7476 and a residual standard error of 5.376. The model shows a positive relationship between neck size and body length, indicating that bears with larger neck measurements tend to have greater body lengths.
@@ -36,6 +45,15 @@ The regression model has an adjusted R-squared of 0.7476 and a residual standard
 ```{r}
 model.2 <- lm(LENGTH~HEADLEN,data=bears)
 summary.lm(model.2)
+```
+
+```{r}
+plot(LENGTH ~ HEADLEN, data = bears,
+     main = "Body Length vs. Head Length",
+     xlab = "Head Length",
+     ylab = "Body Length",
+     pch = 19, col = "steelblue")
+abline(model.2, col = "red", lwd = 2)
 ```
 
 ### Model LENGTH ~ HEADLEN Summary 
@@ -49,6 +67,15 @@ model.3 <- lm(LENGTH~HEADWTH,data=bears)
 summary.lm(model.3)
 ```
 
+```{r}
+plot(LENGTH ~ HEADWTH, data = bears,
+     main = "Body Length vs. Head Width",
+     xlab = "Head Width",
+     ylab = "Body Length",
+     pch = 19, col = "steelblue")
+abline(model.3, col = "red", lwd = 2)
+```
+
 ### Model LENGTH ~ HEADWTH Summary
 
 The regression model has an adjusted R-squared of 0.5321 and a residual standard error of 7.32. Although the model demonstrates a positive relationship between head width and body length, head width is a weaker predictor of body length than head length because it has a lower adjusted R-squared and a higher residual standard error.
@@ -60,6 +87,15 @@ model.4 <- lm(LENGTH~CHEST,data=bears)
 summary.lm(model.4)
 ```
 
+```{r}
+plot(LENGTH ~ CHEST, data = bears,
+     main = "Body Length vs. Chest Size",
+     xlab = "Chest Size",
+     ylab = "Body Length",
+     pch = 19, col = "steelblue")
+abline(model.4, col = "red", lwd = 2)
+```
+
 ### Model LENGTH ~ CHEST Summary
 
 The regression model has an adjusted R-squared of 0.7869 and a residual standard error of 4.939. The model demonstrates a positive relationship between chest size and body length, indicating that bears with larger chest measurements tend to have greater body lengths. Chest size is a stronger predictor than head width but a weaker predictor than head length.
@@ -67,8 +103,17 @@ The regression model has an adjusted R-squared of 0.7869 and a residual standard
 ## Model LENGTH ~ WEIGHT
 
 ```{r}
-model.5 <- lm(LENGTH~WEIGHT,data=bears)
+model.5 <- lm(LENGTH ~ WEIGHT, data = bears)
 summary.lm(model.5)
+```
+
+```{r}
+plot(LENGTH ~ WEIGHT, data = bears,
+     main = "Body Length vs. Weight",
+     xlab = "Weight",
+     ylab = "Body Length",
+     pch = 19, col = "steelblue")
+abline(model.5, col = "red", lwd = 2)
 ```
 
 ### Model LENGTH ~ WEIGHT Summary
